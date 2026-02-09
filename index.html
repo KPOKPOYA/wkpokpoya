@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Kpokpoya Wesley - Développeur Logiciel Junior spécialisé en IT & Fintech">
+    <title>Kpokpoya Wesley - Développeur Logiciel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo">KW</span>
+                <span class="brand-name">Kpokpoya Wesley</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link" data-fr="Accueil" data-en="Home">Accueil</a></li>
+                <li><a href="#about" class="nav-link" data-fr="À propos" data-en="About">À propos</a></li>
+                <li><a href="#skills" class="nav-link" data-fr="Compétences" data-en="Skills">Compétences</a></li>
+                <li><a href="#experience" class="nav-link" data-fr="Expérience" data-en="Experience">Expérience</a></li>
+                <li><a href="#projects" class="nav-link" data-fr="Projets" data-en="Projects">Projets</a></li>
+                <li><a href="#contact" class="nav-link" data-fr="Contact" data-en="Contact">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <!-- Language Toggle -->
+                <button class="lang-toggle" id="lang-toggle" aria-label="Changer de langue">
+                    <span class="lang-icon">🇫🇷</span>
+                </button>
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Basculer le thème">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <!-- Mobile Menu Toggle -->
+                <button class="menu-toggle" id="menu-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span data-fr="Bonjour, je suis" data-en="Hello, I'm">Bonjour, je suis</span>
+                        <span class="highlight">Kpokpoya Wesley</span>
+                    </h1>
+                    <h2 class="hero-subtitle" data-fr="Développeur Logiciel Junior" data-en="Junior Software Developer">
+                        Développeur Logiciel Junior
+                    </h2>
+                    <p class="hero-description" 
+                       data-fr="Passionné par le développement d'applications IT et fintech. Spécialisé en Java, Flutter, et systèmes de paiement mobile."
+                       data-en="Passionate about IT and fintech application development. Specialized in Java, Flutter, and mobile payment systems.">
+                        Passionné par le développement d'applications . Spécialisé en Java et Flutter.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary">
+                            <span data-fr="Me contacter" data-en="Contact Me">Me contacter</span>
+                        </a>
+                        <a href="assets/Kpokpoya_Wesley_CV.pdf" download class="btn btn-secondary">
+                            <span data-fr="Télécharger CV" data-en="Download CV">Télécharger CV</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-placeholder">
+                     <img src="assets/images/profile.png" alt="Kpokpoya Wesley" style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" fill="var(--bg-color)"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title" data-fr="À propos de moi" data-en="About Me">À propos de moi</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description" 
+                       data-fr="Jeune développeur logiciel passionné par les systèmes et applications informatiques. Compétences solides en Java (POO, Swing), développement Web et mobile (Flutter), bases de données, réseaux GSM, et systèmes de paiement mobile. Capable de concevoir et livrer des applications complètes, optimisées et sécurisées. Cherche stage ou emploi junior en IT / fintech pour appliquer ses compétences dans des projets réels et innovants."
+                       data-en="Junior Software Developer passionate about software systems and applications. Strong skills in Java (OOP, Swing), Web & Mobile Development (Flutter), Databases, GSM networks, and mobile payment systems. Able to design and deliver complete, optimized, and secure applications. Looking for an internship or junior role in IT / fintech to contribute to real-world innovative projects.">
+                        Jeune développeur logiciel passionné par les systèmes et applications informatiques. Compétences solides en Java (POO, Swing), développement Web et mobile (Flutter), bases de données, réseaux GSM, et systèmes de paiement mobile. Capable de concevoir et livrer des applications complètes, optimisées et sécurisées. Cherche stage ou emploi junior en IT / fintech pour appliquer ses compétences dans des projets réels et innovants.
+                    </p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <span class="info-label" data-fr="📧 Email" data-en="📧 Email">📧 Email</span>
+                            <span class="info-value">wkpokpoya@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label" data-fr="📱 WhatsApp" data-en="📱 WhatsApp">📱 WhatsApp</span>
+                            <span class="info-value">+229 01 48 08 46 73</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label" data-fr="📍 Localisation" data-en="📍 Location">📍 Localisation</span>
+                            <span class="info-value">Benin</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <h2 class="section-title" data-fr="Compétences" data-en="Skills">Compétences</h2>
+            <div class="skills-grid">
+                <!-- Skill Card 1 -->
+                <div class="skill-card">
+                    <div class="skill-icon">💻</div>
+                    <h3 class="skill-title" data-fr="Développement Logiciel" data-en="Software Development">Développement Logiciel</h3>
+                    <ul class="skill-list">
+                        <li data-fr="Java (POO, Swing, applications desktop)" data-en="Java (OOP, Swing, desktop apps)">Java (POO, Swing, applications desktop)</li>
+                        <li data-fr="Analyse, debugging, optimisation" data-en="Analysis, debugging, optimization">Analyse, debugging, optimisation</li>
+                        <li data-fr="Cycle de développement complet" data-en="Full software lifecycle">Cycle de développement complet</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 2 -->
+                <div class="skill-card">
+                    <div class="skill-icon">📱</div>
+                    <h3 class="skill-title" data-fr="Développement Mobile" data-en="Mobile Development">Développement Mobile</h3>
+                    <ul class="skill-list">
+                        <li data-fr="Flutter (applications Android)" data-en="Flutter (Android apps)">Flutter (applications Android)</li>
+                        <li data-fr="Android Studio, gestion UI" data-en="Android Studio, UI management">Android Studio, gestion UI</li>
+                        <li data-fr="Déploiement d'applications mobiles" data-en="Mobile app deployment">Déploiement d'applications mobiles</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 3 -->
+                <div class="skill-card">
+                    <div class="skill-icon">🌐</div>
+                    <h3 class="skill-title" data-fr="Développement Web" data-en="Web Development">Développement Web</h3>
+                    <ul class="skill-list">
+                        <li>HTML, CSS, JavaScript</li>
+                        <li data-fr="Personnalisation WordPress" data-en="WordPress customization">Personnalisation WordPress</li>
+                        <li data-fr="Design responsive, déploiement" data-en="Responsive design, deployment">Design responsive, déploiement</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 4 -->
+                <div class="skill-card">
+                    <div class="skill-icon">🗄️</div>
+                    <h3 class="skill-title" data-fr="Backend & Bases de Données" data-en="Backend & Databases">Backend & Bases de Données</h3>
+                    <ul class="skill-list">
+                        <li>PostgreSQL, Supabase</li>
+                        <li data-fr="Modélisation de données" data-en="Data modeling">Modélisation de données</li>
+                        <li data-fr="Fondamentaux REST API, PHP" data-en="REST API fundamentals, PHP">Fondamentaux REST API, PHP</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 5 -->
+                <div class="skill-card">
+                    <div class="skill-icon">📡</div>
+                    <h3 class="skill-title" data-fr="Réseaux & Télécoms" data-en="Networks & Telecommunications">Réseaux & Télécoms</h3>
+                    <ul class="skill-list">
+                        <li data-fr="Modems GSM & passerelles (NeoGate TG200)" data-en="GSM modems & gateways (NeoGate TG200)">Modems GSM & passerelles (NeoGate TG200)</li>
+                        <li data-fr="Commandes AT, SMS & USSD" data-en="AT commands, SMS & USSD">Commandes AT, SMS & USSD</li>
+                        <li data-fr="Environnements Linux / WSL" data-en="Linux / WSL environments">Environnements Linux / WSL</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 6 -->
+                <div class="skill-card">
+                    <div class="skill-icon">💳</div>
+                    <h3 class="skill-title" data-fr="Paiement Mobile & Fintech" data-en="Mobile Payment & Fintech">Paiement Mobile & Fintech</h3>
+                    <ul class="skill-list">
+                        <li data-fr="MTN Mobile Money & flux USSD" data-en="MTN Mobile Money & USSD flows">MTN Mobile Money & flux USSD</li>
+                        <li data-fr="Systèmes de paiement SMS" data-en="SMS payment systems">Systèmes de paiement SMS</li>
+                        <li data-fr="Agrégateurs de paiement (Fedapay)" data-en="Payment aggregators (Fedapay)">Agrégateurs de paiement (Fedapay)</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 7 -->
+                <div class="skill-card">
+                    <div class="skill-icon">🛠️</div>
+                    <h3 class="skill-title" data-fr="Outils & Environnements" data-en="Tools & Environments">Outils & Environnements</h3>
+                    <ul class="skill-list">
+                        <li>Git & GitHub</li>
+                        <li>NetBeans, Android Studio</li>
+                        <li data-fr="Linux / WSL, documentation technique" data-en="Linux / WSL, technical documentation">Linux / WSL, documentation technique</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience section">
+        <div class="container">
+            <h2 class="section-title" data-fr="Expérience" data-en="Experience">Expérience</h2>
+            <div class="timeline">
+                <!-- Experience 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title" data-fr="Développeur Logiciel Junior" data-en="Junior Software Developer">Développeur Logiciel Junior</h3>
+                        <span class="timeline-subtitle" data-fr="Projets Académiques & Personnels" data-en="Academic & Personal Projects">Projets Académiques & Personnels</span>
+                        <ul class="timeline-list">
+                            <li data-fr="Applications desktop Java Swing avec PostgreSQL / Supabase" data-en="Java Swing desktop apps with PostgreSQL / Supabase">Applications desktop Java Swing avec PostgreSQL / Supabase</li>
+                            <li data-fr="Cycle complet : analyse → développement → tests" data-en="Full lifecycle: analysis → development → testing">Cycle complet : analyse → développement → tests</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title" data-fr="Développeur Web Junior" data-en="Junior Web Developer">Développeur Web Junior</h3>
+                        <span class="timeline-subtitle" data-fr="Projets Freelance & Personnels" data-en="Freelance & Personal Projects">Projets Freelance & Personnels</span>
+                        <ul class="timeline-list">
+                            <li data-fr="Sites web institutionnels et personnels responsives" data-en="Responsive institutional & personal websites">Sites web institutionnels et personnels responsives</li>
+                            <li data-fr="Personnalisation WordPress" data-en="WordPress customization">Personnalisation WordPress</li>
+                            <li data-fr="Déploiement frontend avec GitHub Pages & Vercel" data-en="Frontend deployment with GitHub Pages & Vercel">Déploiement frontend avec GitHub Pages & Vercel</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title" data-fr="Technicien Réseau & Télécom Junior" data-en="Junior Network & Telecom Technician">Technicien Réseau & Télécom Junior</h3>
+                        <span class="timeline-subtitle" data-fr="Projets Techniques" data-en="Technical Projects">Projets Techniques</span>
+                        <ul class="timeline-list">
+                            <li data-fr="Configuration et tests de modems GSM" data-en="GSM modem setup & testing">Configuration et tests de modems GSM</li>
+                            <li data-fr="Flux SMS / USSD via commandes AT" data-en="SMS / USSD flows using AT commands">Flux SMS / USSD via commandes AT</li>
+                            <li data-fr="Communication série (Linux & Windows)" data-en="Serial communication (Linux & Windows)">Communication série (Linux & Windows)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title" data-fr="Analyste Fonctionnel Junior" data-en="Junior Functional Analyst">Analyste Fonctionnel Junior</h3>
+                        <span class="timeline-subtitle" data-fr="Projets Académiques" data-en="Academic Projects">Projets Académiques</span>
+                        <ul class="timeline-list">
+                            <li data-fr="User stories & documentation des exigences" data-en="User stories & requirements documentation">User stories & documentation des exigences</li>
+                            <li data-fr="UML basique & modélisation de données" data-en="Basic UML & data modeling">UML basique & modélisation de données</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title" data-fr="Projets" data-en="Projects">Projets</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <span>📊</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-fr="Système de Gestion Java" data-en="Java Management System">Système de Gestion Java</h3>
+                        <p class="project-description" 
+                           data-fr="Application desktop complète avec interface Swing et base de données PostgreSQL pour la gestion d'inventaire."
+                           data-en="Complete desktop application with Swing interface and PostgreSQL database for inventory management.">
+                            Application desktop complète avec interface Swing et base de données PostgreSQL pour la gestion d'inventaire.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Swing</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                        <a href="#" class="project-link">GitHub →</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <span>💰</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-fr="API Paiement Mobile" data-en="Mobile Payment API">API Paiement Mobile</h3>
+                        <p class="project-description" 
+                           data-fr="Prototype d'API pour intégration de paiements mobiles (MTN Mobile Money) avec flux USSD et validation SMS."
+                           data-en="API prototype for mobile payment integration (MTN Mobile Money) with USSD flows and SMS validation.">
+                            Prototype d'API pour intégration de paiements mobiles (MTN Mobile Money) avec flux USSD et validation SMS.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">REST API</span>
+                            <span class="tech-tag">Mobile Money</span>
+                        </div>
+                        <a href="#" class="project-link">GitHub →</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <span>📱</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-fr="Application Flutter E-Commerce" data-en="Flutter E-Commerce App">Application Flutter E-Commerce</h3>
+                        <p class="project-description" 
+                           data-fr="Application mobile Android avec interface moderne, gestion de panier et intégration de paiement."
+                           data-en="Android mobile app with modern UI, cart management and payment integration.">
+                            Application mobile Android avec interface moderne, gestion de panier et intégration de paiement.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Dart</span>
+                            <span class="tech-tag">Android</span>
+                        </div>
+                        <a href="#" class="project-link">GitHub →</a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <span>🌐</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-fr="Site Web Institutionnel" data-en="Institutional Website">Site Web Institutionnel</h3>
+                        <p class="project-description" 
+                           data-fr="Site web responsive pour une entreprise locale avec CMS WordPress personnalisé et optimisation SEO."
+                           data-en="Responsive website for local business with custom WordPress CMS and SEO optimization.">
+                            Site web responsive pour une entreprise locale avec CMS WordPress personnalisé et optimisation SEO.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">WordPress</span>
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">CSS</span>
+                        </div>
+                        <a href="#" class="project-link">GitHub →</a>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <span>📡</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-fr="Passerelle SMS GSM" data-en="GSM SMS Gateway">Passerelle SMS GSM</h3>
+                        <p class="project-description" 
+                           data-fr="Configuration et automatisation d'une passerelle SMS avec modem GSM pour notifications en temps réel."
+                           data-en="Configuration and automation of SMS gateway with GSM modem for real-time notifications.">
+                            Configuration et automatisation d'une passerelle SMS avec modem GSM pour notifications en temps réel.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">GSM</span>
+                            <span class="tech-tag">Linux</span>
+                            <span class="tech-tag">AT Commands</span>
+                        </div>
+                        <a href="#" class="project-link">GitHub →</a>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <span>🗂️</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-fr="Outil de Gestion de Projet" data-en="Project Management Tool">Outil de Gestion de Projet</h3>
+                        <p class="project-description" 
+                           data-fr="Plateforme web pour suivi de tâches et collaboration d'équipe avec tableau de bord interactif."
+                           data-en="Web platform for task tracking and team collaboration with interactive dashboard.">
+                            Plateforme web pour suivi de tâches et collaboration d'équipe avec tableau de bord interactif.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML/CSS/JS</span>
+                            <span class="tech-tag">Supabase</span>
+                            <span class="tech-tag">REST API</span>
+                        </div>
+                        <a href="#" class="project-link">GitHub →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title" data-fr="Contact" data-en="Contact">Contact</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="contact-subtitle" data-fr="Travaillons ensemble" data-en="Let's Work Together">Travaillons ensemble</h3>
+                    <p class="contact-description" 
+                       data-fr="Je suis actuellement à la recherche d'opportunités de stage ou d'emploi junior en développement logiciel, particulièrement dans les secteurs IT et fintech. N'hésitez pas à me contacter !"
+                       data-en="I am currently looking for internship or junior employment opportunities in software development, particularly in IT and fintech sectors. Feel free to contact me!">
+                        Je suis actuellement à la recherche d'opportunités de stage ou d'emploi junior en développement logiciel, particulièrement dans les secteurs IT et fintech. N'hésitez pas à me contacter !
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:wkpokpoya@gmail.com" class="contact-value">wkpokpoya@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <div>
+                                <span class="contact-label">WhatsApp</span>
+                                <a href="https://wa.me/22901480846" class="contact-value">+229 01 48 08 46 73</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <span class="contact-label" data-fr="Localisation" data-en="Location">Localisation</span>
+                                <span class="contact-value">Benin</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-cta">
+                        <a href="assets/Kpokpoya_Wesley_CV.pdf" download class="btn btn-primary">
+                            <span data-fr="📄 Télécharger mon CV" data-en="📄 Download My CV">📄 Télécharger mon CV</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">
+                <span data-fr="© 2024 Kpokpoya Wesley. Tous droits réservés." data-en="© 2024 Kpokpoya Wesley. All rights reserved.">© 2024 Kpokpoya Wesley. Tous droits réservés.</span>
+            </p>
+            <p class="footer-subtext">
+                <span data-fr="Développé avec passion pour l'IT et la fintech" data-en="Built with passion for IT and fintech">Développé avec passion pour l'IT et la fintech</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
